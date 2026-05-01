@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+Frontend/android/
+Frontend/.expo/
+Frontend/.vscode/
+
+
+
+
+
+# Environment files
+.env
+Frontend/.env
+Backend/.env
+
+# Build folders
+dist/
+build/
+.next/
+
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
